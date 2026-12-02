@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: The pasejo Authors
+# SPDX-FileCopyrightText: The fnox-plugin-pasejo Authors
 # SPDX-License-Identifier: 0BSD
 
 # Handle line endings automatically for files detected as text
@@ -22,5 +22,3 @@
 *.html          text
 *.xml           text
 *.rc            text
-*.lua           text
-*.toml          text

@@ -1,5 +1,5 @@
 <!--
-SPDX-FileCopyrightText: The pasejo Authors
+SPDX-FileCopyrightText: The fnox-plugin-pasejo Authors
 SPDX-License-Identifier: 0BSD
 -->
 
