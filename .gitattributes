@@ -22,5 +22,3 @@
 *.html          text
 *.xml           text
 *.rc            text
-*.lua           text
-*.toml          text

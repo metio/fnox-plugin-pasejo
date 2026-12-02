@@ -11,3 +11,7 @@ authors:
   email: seb@hoß.de
 url: https://github.com/metio/fnox-plugin-pasejo/
 license: 0BSD
+keywords:
+  - age-encryption
+  - fnox
+  - secrets
