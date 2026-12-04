@@ -25,10 +25,9 @@ export PASEJO_DATA_DIR="$work/pasejo-data"
 export FNOX_DATA_DIR="$work/fnox-data"
 unset PASEJO_DEFAULT_STORE
 
-# age 1.4 generates post-quantum hybrid keys by default, and released pasejo
-# encrypts to age1pq1 recipients only through age-plugin-pq. -pq=false asks
-# for a classic X25519 key on age 1.3 and later.
-age-keygen -pq=false -o "$work/identity" 2> /dev/null
+# pasejo requires post-quantum recipients for a new store. age 1.4 generates
+# post-quantum keys by default, and -pq asks for one on age 1.3 as well.
+age-keygen -pq -o "$work/identity" 2> /dev/null
 "$pasejo" store add --name main --path "$work/store"
 "$pasejo" identity add --file "$work/identity"
 "$pasejo" recipient add --public-key "$(age-keygen -y "$work/identity")"
