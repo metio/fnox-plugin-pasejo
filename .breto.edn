@@ -1,7 +1,7 @@
 ;; SPDX-FileCopyrightText: The pasejo Authors
 ;; SPDX-License-Identifier: 0BSD
 
-{:packages ["@lint" "stylua" "selene" "fnox" "pasejo" "age"]
+{:packages ["@lint" "stylua" "selene" "fnox" "pasejo@2026.12.4" "age"]
  :commands
  {"ci-stylua" {:run ["stylua" "--check" "."]}
   "ci-selene" {:run ["selene" "."]}
